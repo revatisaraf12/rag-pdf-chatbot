@@ -1,0 +1,14 @@
+# Secret files - never upload these!
+.env
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# HuggingFace cache
+.cache/
+
+# VS Code
+.vscode/
